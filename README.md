@@ -7,6 +7,14 @@ This website was developed for Benedictine University's Computer Science Club as
 
 The purpose of this website is to provide a central platform where students can learn about the club, explore student projects, view club events, meet the executive board, and become members.
 
+
+## Live Website
+
+The Computer Science Club website is hosted using GitHub Pages.
+
+[Visit the Computer Science Club Website](https://farwah-mirza.github.io/benu-cs-club-website/)
+
+
 ## Technologies Used
 
 - HTML5
