@@ -573,6 +573,15 @@ nav .nav-cta[aria-current="page"] {
     border-radius: 8px;
 }
 
+.registration-link {
+    text-align: center;
+}
+
+.form-help {
+    font-size: 14px;
+    text-align: center;
+    margin: 0;
+}
 
 /* Footer */
 footer {
